@@ -1,0 +1,125 @@
+/* =================================
+   ABOUT SECTION - COLOR SYSTEM
+================================= */
+
+.about-section {
+  /* Brand */
+  --about-primary: #4568f5;
+  --about-primary-hover: #3455df;
+  --about-primary-soft: #7895ff;
+
+  /* Backgrounds */
+  --about-background: #ffffff;
+  --about-card-background: #f8faff;
+  --about-icon-background: rgba(69, 104, 245, 0.1);
+
+  /* Text */
+  --about-heading: #111827;
+  --about-subheading: #344054;
+  --about-description: #64748b;
+  --about-muted: #94a3b8;
+
+  /* Borders */
+  --about-border: #e5eaf1;
+  --about-border-light: #edf0f7;
+
+  /* Effects */
+  --about-card-shadow: 0 15px 40px rgba(15, 23, 42, 0.05);
+  --about-hover-shadow: 0 20px 45px rgba(69, 104, 245, 0.1);
+
+  background-color: var(--about-background);
+}
+
+/* =================================
+   ABOUT SECTION - DARK MODE
+================================= */
+
+.dark .about-section {
+  --about-primary: #7895ff;
+  --about-primary-hover: #4568f5;
+  --about-primary-soft: #9aafff;
+
+  --about-background: #0b1120;
+  --about-card-background: #151e30;
+  --about-icon-background: rgba(120, 149, 255, 0.12);
+
+  --about-heading: #ffffff;
+  --about-subheading: #cbd5e1;
+  --about-description: #94a3b8;
+  --about-muted: #64748b;
+
+  --about-border: #293651;
+  --about-border-light: #293651;
+
+  --about-card-shadow: 0 15px 40px rgba(0, 0, 0, 0.15);
+  --about-hover-shadow: 0 20px 45px rgba(0, 0, 0, 0.25);
+}
+
+/* =================================
+   ABOUT CARDS
+================================= */
+
+.about-card {
+  background: var(--about-card-background);
+  border-color: var(--about-border);
+  box-shadow: var(--about-card-shadow);
+  transition:
+    transform 0.3s ease,
+    border-color 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+.about-card:hover {
+  transform: translateY(-5px);
+  border-color: var(--about-primary);
+  box-shadow: var(--about-hover-shadow);
+}
+
+.about-icon {
+  background: var(--about-icon-background);
+  color: var(--about-primary);
+  transition:
+    background 0.3s ease,
+    color 0.3s ease;
+}
+
+.about-card:hover .about-icon {
+  background: var(--about-primary);
+  color: #ffffff;
+}
+
+/* =================================
+   ABOUT BUTTON
+================================= */
+
+.about-button {
+  background: var(--about-primary);
+  color: #ffffff;
+  transition:
+    background 0.3s ease,
+    transform 0.3s ease;
+}
+
+.about-button:hover {
+  background: var(--about-primary-hover);
+  transform: translateY(-3px);
+}
+
+/* =================================
+   ABOUT ANIMATIONS
+================================= */
+
+.about-card,
+.about-button {
+  will-change: transform;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .about-section *,
+  .about-section *::before,
+  .about-section *::after {
+    animation: none !important;
+    transition: none !important;
+    scroll-behavior: auto !important;
+  }
+}

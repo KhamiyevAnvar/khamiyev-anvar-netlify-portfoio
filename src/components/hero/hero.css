@@ -1,0 +1,119 @@
+/* ==============================
+   HERO COLOR VARIABLES
+============================== */
+
+.hero-section {
+  /* Brand */
+  --hero-primary: #4568f5;
+  --hero-primary-hover: #3455df;
+  --hero-primary-light: #7895ff;
+
+  /* Background */
+  --hero-bg: #ffffff;
+  --hero-card: #ffffff;
+  --hero-card-soft: #f8faff;
+
+  /* Text */
+  --hero-heading: #111827;
+  --hero-role: #344054;
+  --hero-text: #64748b;
+  --hero-muted: #94a3b8;
+
+  /* Borders */
+  --hero-border: #e5eaf1;
+  --hero-border-light: #edf0f7;
+
+  /* Status */
+  --hero-success: #10b981;
+  --hero-success-light: #34d399;
+
+  /* Code colors */
+  --hero-code-purple: #a855f7;
+  --hero-code-green: #059669;
+  --hero-code-orange: #d97706;
+  --hero-code-blue: #2563eb;
+
+  /* Decorative colors */
+  --hero-dot-red: #ff6b6b;
+  --hero-dot-yellow: #fbbf24;
+  --hero-dot-green: #34d399;
+
+  /* Shadows */
+  --hero-card-shadow: 0 25px 80px rgba(15, 23, 42, 0.1);
+  --hero-button-shadow: 0 10px 30px rgba(69, 104, 245, 0.22);
+  --hero-button-shadow-hover: 0 15px 35px rgba(69, 104, 245, 0.3);
+
+  background-color: var(--hero-bg);
+}
+
+/* ==============================
+   HERO DARK MODE
+============================== */
+
+.dark .hero-section {
+  --hero-primary: #7895ff;
+  --hero-primary-hover: #4568f5;
+  --hero-primary-light: #7895ff;
+
+  --hero-bg: #0b1120;
+  --hero-card: #151e30;
+  --hero-card-soft: #151e30;
+
+  --hero-heading: #ffffff;
+  --hero-role: #cbd5e1;
+  --hero-text: #94a3b8;
+  --hero-muted: #94a3b8;
+
+  --hero-border: #293651;
+  --hero-border-light: #293651;
+
+  --hero-success: #10b981;
+  --hero-success-light: #34d399;
+
+  --hero-code-purple: #a855f7;
+  --hero-code-green: #34d399;
+  --hero-code-orange: #fbbf24;
+  --hero-code-blue: #7895ff;
+
+  --hero-card-shadow: 0 25px 80px rgba(0, 0, 0, 0.3);
+}
+
+/* ==============================
+   HERO ANIMATIONS
+============================== */
+
+.hero-grid {
+  background-image:
+    linear-gradient(#64748b 1px, transparent 1px),
+    linear-gradient(90deg, #64748b 1px, transparent 1px);
+  background-size: 55px 55px;
+}
+
+.hero-glow {
+  background: var(--hero-primary);
+}
+
+.hero-card {
+  background: var(--hero-card);
+  border-color: var(--hero-border);
+  box-shadow: var(--hero-card-shadow);
+}
+
+.hero-button {
+  background: var(--hero-primary);
+  box-shadow: var(--hero-button-shadow);
+}
+
+.hero-button:hover {
+  background: var(--hero-primary-hover);
+  box-shadow: var(--hero-button-shadow-hover);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hero-section *,
+  .hero-section *::before,
+  .hero-section *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
