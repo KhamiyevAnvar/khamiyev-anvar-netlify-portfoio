@@ -1,8 +1,8 @@
-import About from "@/components/about/Abouts";
-import Contact from "@/components/contact/Contacts";
-import Hero from "@/components/hero/Heros";
-import Portfolio from "@/components/portfolio/Portfolios";
-import Skills from "@/components/skills/Skillss";
+import About from "@/components/about/About";
+import Contact from "@/components/contact/Contact";
+import Hero from "@/components/hero/Hero";
+import Portfolio from "@/components/portfolio/Portfolio";
+import Skills from "@/components/skills/Skill";
 import Image from "next/image";
 
 export default function Home() {
