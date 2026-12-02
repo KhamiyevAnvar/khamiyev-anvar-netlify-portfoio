@@ -1,0 +1,179 @@
+/* =================================
+   PORTFOLIO COLORS
+================================= */
+
+.portfolio-section {
+  --portfolio-primary: #4568f5;
+  --portfolio-primary-light: #7895ff;
+
+  --portfolio-heading: #111827;
+  --portfolio-description: #64748b;
+  --portfolio-subtitle: #4568f5;
+
+  --portfolio-card: #ffffff;
+  --portfolio-card-border: #e5eaf1;
+  --portfolio-card-hover: #f8faff;
+
+  --portfolio-image-bg: #eef2ff;
+  --portfolio-image-icon: #4568f5;
+
+  --portfolio-tag-bg: #f1f5f9;
+  --portfolio-tag-text: #475467;
+
+  --portfolio-link: #344054;
+  --portfolio-link-disabled: #94a3b8;
+}
+
+/* Dark Mode */
+
+.dark .portfolio-section {
+  --portfolio-primary: #7895ff;
+  --portfolio-primary-light: #a5b8ff;
+
+  --portfolio-heading: #f8fafc;
+  --portfolio-description: #94a3b8;
+  --portfolio-subtitle: #7895ff;
+
+  --portfolio-card: #151e30;
+  --portfolio-card-border: #293651;
+  --portfolio-card-hover: #1b2940;
+
+  --portfolio-image-bg: #202d4a;
+  --portfolio-image-icon: #7895ff;
+
+  --portfolio-tag-bg: #202d40;
+  --portfolio-tag-text: #cbd5e1;
+
+  --portfolio-link: #cbd5e1;
+  --portfolio-link-disabled: #64748b;
+}
+
+/* =================================
+   SECTION
+================================= */
+
+.portfolio-subtitle {
+  color: var(--portfolio-subtitle);
+}
+
+.portfolio-heading {
+  color: var(--portfolio-heading);
+}
+
+.portfolio-highlight {
+  color: var(--portfolio-primary);
+}
+
+.portfolio-description {
+  color: var(--portfolio-description);
+}
+
+/* =================================
+   PROJECT CARD
+================================= */
+
+.portfolio-card {
+  background: var(--portfolio-card);
+  border-color: var(--portfolio-card-border);
+}
+
+.portfolio-card:hover {
+  border-color: var(--portfolio-primary);
+  box-shadow: 0 18px 45px rgba(69, 104, 245, 0.09);
+}
+
+/* =================================
+   PROJECT IMAGE
+================================= */
+
+.portfolio-image {
+  background: var(--portfolio-image-bg);
+}
+
+.portfolio-placeholder {
+  background:
+    radial-gradient(
+      circle at 50% 40%,
+      rgba(69, 104, 245, 0.13),
+      transparent 65%
+    ),
+    var(--portfolio-image-bg);
+}
+
+.portfolio-placeholder-icon {
+  background: var(--portfolio-card);
+  color: var(--portfolio-image-icon);
+  box-shadow: 0 10px 35px rgba(69, 104, 245, 0.1);
+}
+
+.portfolio-placeholder-text {
+  color: var(--portfolio-description);
+}
+
+.portfolio-project-number {
+  background: var(--portfolio-card);
+  color: var(--portfolio-primary);
+}
+
+/* =================================
+   TECHNOLOGY TAGS
+================================= */
+
+.portfolio-tag {
+  background: var(--portfolio-tag-bg);
+  color: var(--portfolio-tag-text);
+}
+
+/* =================================
+   LINKS
+================================= */
+
+.portfolio-links {
+  border-color: var(--portfolio-card-border);
+}
+
+.portfolio-link {
+  color: var(--portfolio-link);
+}
+
+.portfolio-link:hover {
+  color: var(--portfolio-primary);
+}
+
+.portfolio-demo {
+  color: var(--portfolio-primary);
+}
+
+.portfolio-demo:hover {
+  color: var(--portfolio-primary-light);
+}
+
+.portfolio-link-disabled {
+  color: var(--portfolio-link-disabled);
+  cursor: default;
+}
+
+.portfolio-contact {
+  color: var(--portfolio-primary);
+}
+
+.portfolio-contact:hover {
+  color: var(--portfolio-primary-light);
+}
+
+/* Load More Projects */
+
+.portfolio-load-description {
+  color: var(--portfolio-description);
+}
+
+.portfolio-load-button {
+  background: var(--portfolio-primary);
+  color: #ffffff;
+  transition: all 0.3s ease;
+}
+
+.portfolio-load-button:hover {
+  transform: translateY(-4px);
+  filter: brightness(0.9);
+}

@@ -1,0 +1,165 @@
+/* ================================
+   CONTACT SECTION COLORS
+================================ */
+
+.contact-section {
+  --contact-background: #f5f7fc;
+  --contact-heading: #111827;
+  --contact-description: #64748b;
+  --contact-primary: #4568f5;
+  --contact-border: #e5eaf1;
+  --contact-card: #ffffff;
+  --contact-card-hover: #f8faff;
+  --contact-icon-background: #edf2ff;
+  --contact-muted: #94a3b8;
+  --contact-footer-link: #64748b;
+
+  background: var(--contact-background);
+  color: var(--contact-heading);
+  transition:
+    background-color 0.3s ease,
+    color 0.3s ease;
+}
+
+.dark .contact-section {
+  --contact-background: #0b1120;
+  --contact-heading: #f8fafc;
+  --contact-description: #94a3b8;
+  --contact-primary: #7895ff;
+  --contact-border: #293651;
+  --contact-card: #151e30;
+  --contact-card-hover: #1b2940;
+  --contact-icon-background: #202f50;
+  --contact-muted: #64748b;
+  --contact-footer-link: #94a3b8;
+}
+
+/* ================================
+   CONTACT CONTENT
+================================ */
+
+.contact-eyebrow {
+  color: var(--contact-primary);
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 3px;
+}
+
+.contact-heading {
+  color: var(--contact-heading);
+}
+
+.contact-accent {
+  color: var(--contact-primary);
+}
+
+.contact-description {
+  color: var(--contact-description);
+}
+
+/* ================================
+   EMAIL BUTTON
+================================ */
+
+.contact-email-button {
+  background: var(--contact-primary);
+  color: #ffffff;
+  box-shadow: 0 10px 30px rgba(69, 104, 245, 0.18);
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+.contact-email-button:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 15px 35px rgba(69, 104, 245, 0.3);
+}
+
+/* ================================
+   CONTACT INFO CARDS
+================================ */
+
+.contact-info-card {
+  border-color: var(--contact-border);
+  background: var(--contact-card);
+}
+
+.contact-info-card:hover {
+  background: var(--contact-card-hover);
+  border-color: var(--contact-primary);
+}
+
+.contact-info-icon {
+  background: var(--contact-icon-background);
+  color: var(--contact-primary);
+}
+
+.contact-info-label {
+  color: var(--contact-muted);
+}
+
+.contact-info-value {
+  color: var(--contact-heading);
+}
+
+.contact-arrow {
+  color: var(--contact-muted);
+}
+
+.contact-info-card:hover .contact-arrow {
+  color: var(--contact-primary);
+}
+
+/* ================================
+   SOCIAL LINKS
+================================ */
+
+.contact-social-row {
+  border-color: var(--contact-border);
+}
+
+.contact-social-title {
+  color: var(--contact-description);
+}
+
+.contact-social-icon {
+  border-color: var(--contact-border);
+  background: var(--contact-card);
+  color: var(--contact-heading);
+}
+
+.contact-social-icon:hover {
+  border-color: var(--contact-primary);
+  background: var(--contact-icon-background);
+  color: var(--contact-primary);
+}
+
+/* ================================
+   FOOTER
+================================ */
+
+.contact-logo {
+  color: var(--contact-heading);
+}
+
+.contact-footer-link {
+  color: var(--contact-footer-link);
+}
+
+.contact-footer-link:hover {
+  color: var(--contact-primary);
+}
+
+.contact-copyright {
+  color: var(--contact-muted);
+}
+
+/* ================================
+   RESPONSIVE
+================================ */
+
+@media (max-width: 640px) {
+  .contact-section {
+    border-radius: 24px 24px 0 0;
+  }
+}
