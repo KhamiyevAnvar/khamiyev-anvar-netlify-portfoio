@@ -1,0 +1,136 @@
+/* =================================
+   SKILLS SECTION - COLORS
+================================= */
+
+.skills-section {
+  --skills-primary: #4568f5;
+  --skills-primary-light: #7895ff;
+
+  --skills-heading: #111827;
+  --skills-description: #64748b;
+  --skills-subtitle: #4568f5;
+
+  --skills-card: #ffffff;
+  --skills-card-border: #e5eaf1;
+  --skills-card-hover: #f8faff;
+
+  --skills-icon-bg: #eef2ff;
+  --skills-icon-color: #4568f5;
+
+  --skills-tag-bg: #f1f5f9;
+  --skills-tag-text: #475467;
+
+  --skills-number: #94a3b8;
+  --skills-feature-bg: #ffffff;
+  --skills-feature-border: #e5eaf1;
+}
+
+/* Dark Mode */
+
+.dark .skills-section {
+  --skills-primary: #7895ff;
+  --skills-primary-light: #a5b8ff;
+
+  --skills-heading: #f8fafc;
+  --skills-description: #94a3b8;
+  --skills-subtitle: #7895ff;
+
+  --skills-card: #151e30;
+  --skills-card-border: #293651;
+  --skills-card-hover: #1b2940;
+
+  --skills-icon-bg: #202d4a;
+  --skills-icon-color: #7895ff;
+
+  --skills-tag-bg: #202d40;
+  --skills-tag-text: #cbd5e1;
+
+  --skills-number: #64748b;
+  --skills-feature-bg: #151e30;
+  --skills-feature-border: #293651;
+}
+
+/* =================================
+   SECTION ELEMENTS
+================================= */
+
+.skills-subtitle {
+  color: var(--skills-subtitle);
+}
+
+.skills-heading {
+  color: var(--skills-heading);
+}
+
+.skills-highlight {
+  color: var(--skills-primary);
+}
+
+.skills-description {
+  color: var(--skills-description);
+}
+
+/* =================================
+   MAIN CARDS
+================================= */
+
+.skills-card {
+  background: var(--skills-card);
+  border-color: var(--skills-card-border);
+}
+
+.skills-card:hover {
+  background: var(--skills-card-hover);
+  border-color: var(--skills-primary);
+  box-shadow: 0 15px 40px rgba(69, 104, 245, 0.08);
+}
+
+.skills-icon {
+  background: var(--skills-icon-bg);
+  color: var(--skills-icon-color);
+}
+
+.skills-number {
+  color: var(--skills-number);
+}
+
+.skills-card-heading {
+  color: var(--skills-heading);
+}
+
+/* =================================
+   TECHNOLOGY TAGS
+================================= */
+
+.skills-tag {
+  background: var(--skills-tag-bg);
+  color: var(--skills-tag-text);
+  transition: all 0.25s ease;
+}
+
+.skills-tag:hover {
+  background: var(--skills-primary);
+  color: #ffffff;
+}
+
+/* =================================
+   ADDITIONAL SKILLS
+================================= */
+
+.skills-feature {
+  background: var(--skills-feature-bg);
+  border-color: var(--skills-feature-border);
+}
+
+.skills-feature:hover {
+  border-color: var(--skills-primary);
+  box-shadow: 0 10px 30px rgba(69, 104, 245, 0.08);
+}
+
+.skills-feature-icon {
+  color: var(--skills-primary);
+}
+
+.skills-feature-text {
+  color: var(--skills-heading);
+}

@@ -4,7 +4,7 @@ import "./hero.css";
 
 export default function Hero() {
   return (
-    <section className="hero-section relative flex min-h-[calc(100svh-84px)] items-center overflow-hidden px-5 py-20 transition-colors duration-300 sm:px-8 lg:px-10">
+    <section className="hero-section relative flex min-h-[calc(100svh-84px)] w-full items-center overflow-hidden px-5 py-20 transition-colors duration-300 sm:px-8 lg:px-10">
       {/* Animated Background */}
       <div className="pointer-events-none absolute inset-0 overflow-hidden">
         <div className="hero-grid absolute inset-0 opacity-[0.035] dark:opacity-[0.07]" />
@@ -171,7 +171,6 @@ export default function Hero() {
 
         {/* Right Visual */}
         <div className="relative mx-auto hidden h-[480px] w-full max-w-[440px] items-center justify-center lg:flex">
-          {/* Outer Glow */}
           <div
             className="absolute h-[360px] w-[360px] rounded-full blur-[80px]"
             style={{
@@ -180,7 +179,6 @@ export default function Hero() {
             }}
           />
 
-          {/* Main Circle */}
           <div
             className="absolute h-[330px] w-[330px] rounded-full border"
             style={{ borderColor: "var(--hero-border)" }}
@@ -274,7 +272,6 @@ export default function Hero() {
               >
                 Always building something.
               </span>
-
               <span
                 className="h-2 w-2 animate-pulse rounded-full"
                 style={{ background: "var(--hero-success)" }}

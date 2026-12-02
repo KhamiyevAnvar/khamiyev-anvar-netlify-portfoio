@@ -1,5 +1,6 @@
-import About from "@/components/about/about";
-import Hero from "@/components/hero/hero";
+import About from "@/components/about/About";
+import Hero from "@/components/hero/Hero";
+import Skills from "@/components/skills/Skills";
 import Image from "next/image";
 
 export default function Home() {
@@ -8,6 +9,7 @@ export default function Home() {
       {/* <main className="flex flex-1 w-full max-w-3xl flex-col items-center justify-between py-32 px-16 bg-white dark:bg-black sm:items-start"></main> */}
       <Hero />
       <About />
+      <Skills />
     </div>
   );
 }
