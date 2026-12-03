@@ -1,0 +1,448 @@
+/* =================================
+   PORTFOLIO PAGE - THEME
+================================= */
+.portfolio-page {
+  --pp-primary: #4568f5;
+  --pp-primary-hover: #3455df;
+  --pp-heading: #111827;
+  --pp-description: #64748b;
+  --pp-background: #ffffff;
+  --pp-card: #ffffff;
+  --pp-border: #e5eaf1;
+  --pp-surface: #f5f7ff;
+
+  /* Shared ProjectCard variables */
+  --portfolio-primary: #4568f5;
+  --portfolio-primary-light: #7895ff;
+  --portfolio-heading: #111827;
+  --portfolio-description: #64748b;
+  --portfolio-subtitle: #4568f5;
+
+  --portfolio-card: #ffffff;
+  --portfolio-card-border: #e5eaf1;
+  --portfolio-card-hover: #f8faff;
+
+  --portfolio-image-bg: #eef2ff;
+  --portfolio-image-icon: #4568f5;
+
+  --portfolio-tag-bg: #f1f5f9;
+  --portfolio-tag-text: #475467;
+
+  --portfolio-link: #344054;
+  --portfolio-link-disabled: #94a3b8;
+
+  width: 100%;
+  flex: 1;
+  min-height: calc(100vh - 84px);
+  padding: 75px 20px 100px;
+
+  background: var(--pp-background);
+  color: var(--pp-heading);
+
+  transition:
+    background-color 0.3s ease,
+    color 0.3s ease;
+}
+.dark .portfolio-page {
+  --pp-primary: #7895ff;
+  --pp-primary-hover: #a5b8ff;
+  --pp-heading: #f8fafc;
+  --pp-description: #94a3b8;
+  --pp-background: #0b1120;
+  --pp-card: #151e30;
+  --pp-border: #293651;
+  --pp-surface: #202d40;
+
+  /* Shared ProjectCard variables */
+  --portfolio-primary: #7895ff;
+  --portfolio-primary-light: #a5b8ff;
+  --portfolio-heading: #f8fafc;
+  --portfolio-description: #94a3b8;
+  --portfolio-subtitle: #7895ff;
+
+  --portfolio-card: #151e30;
+  --portfolio-card-border: #293651;
+  --portfolio-card-hover: #1b2940;
+
+  --portfolio-image-bg: #202d4a;
+  --portfolio-image-icon: #7895ff;
+
+  --portfolio-tag-bg: #202d40;
+  --portfolio-tag-text: #cbd5e1;
+
+  --portfolio-link: #cbd5e1;
+  --portfolio-link-disabled: #64748b;
+}
+
+/* =================================
+   CONTAINER
+================================= */
+
+.portfolio-page-container {
+  width: 100%;
+  max-width: 1280px;
+  margin: 0 auto;
+}
+
+/* =================================
+   INTRODUCTION
+================================= */
+
+.portfolio-intro {
+  text-align: center;
+  margin-bottom: 75px;
+}
+
+.portfolio-intro-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 22px;
+
+  color: var(--pp-primary);
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 3px;
+}
+
+.portfolio-intro-label span {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--pp-primary);
+}
+
+.portfolio-intro h1 {
+  margin: 0;
+  color: var(--pp-heading);
+
+  font-size: clamp(38px, 6vw, 65px);
+  font-weight: 850;
+  line-height: 1.12;
+  letter-spacing: -2.5px;
+}
+
+.portfolio-intro h1 span {
+  color: var(--pp-primary);
+}
+
+.portfolio-intro > p {
+  max-width: 570px;
+  margin: 22px auto 0;
+
+  color: var(--pp-description);
+  font-size: 15px;
+  line-height: 1.9;
+}
+
+.portfolio-total {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+
+  margin-top: 28px;
+  padding: 11px 19px;
+
+  border: 1px solid var(--pp-border);
+  border-radius: 50px;
+
+  background: var(--pp-card);
+  color: var(--pp-description);
+  font-size: 13px;
+}
+
+.portfolio-total svg,
+.portfolio-total strong {
+  color: var(--pp-primary);
+}
+
+.portfolio-total strong {
+  font-size: 15px;
+}
+
+/* =================================
+   CONTROLS
+================================= */
+
+.portfolio-controls {
+  margin-bottom: 38px;
+  padding: 28px;
+
+  border: 1px solid var(--pp-border);
+  border-radius: 20px;
+
+  background: var(--pp-card);
+}
+
+.portfolio-controls-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  margin-bottom: 27px;
+}
+
+.portfolio-controls-heading h2 {
+  margin: 0 0 7px;
+  color: var(--pp-heading);
+  font-size: 21px;
+  font-weight: 750;
+}
+
+.portfolio-controls-heading p {
+  margin: 0;
+  color: var(--pp-description);
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+.portfolio-results-count {
+  flex-shrink: 0;
+  padding: 9px 13px;
+
+  border-radius: 8px;
+  background: var(--pp-surface);
+  color: var(--pp-primary);
+
+  font-size: 12px;
+  font-weight: 700;
+}
+
+/* =================================
+   FILTERS
+================================= */
+
+.portfolio-filters {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 30px;
+}
+
+.portfolio-filter-group {
+  display: flex;
+  flex-direction: column;
+  gap: 13px;
+}
+
+.portfolio-filter-group h3 {
+  margin: 0;
+  color: var(--pp-heading);
+  font-size: 13px;
+  font-weight: 750;
+}
+
+.portfolio-filter-options {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 9px;
+}
+
+.portfolio-filter-button {
+  padding: 10px 16px;
+
+  border: 1px solid var(--pp-border);
+  border-radius: 9px;
+
+  background: var(--pp-card);
+  color: var(--pp-description);
+
+  font-size: 12px;
+  font-weight: 650;
+  cursor: pointer;
+
+  transition: all 0.25s ease;
+}
+
+.portfolio-filter-button:hover {
+  border-color: var(--pp-primary);
+  color: var(--pp-primary);
+}
+
+.portfolio-filter-button.active {
+  border-color: var(--pp-primary);
+  background: var(--pp-primary);
+  color: #ffffff;
+}
+
+.portfolio-year-filter select {
+  min-width: 145px;
+  height: 40px;
+  padding: 0 13px;
+
+  border: 1px solid var(--pp-border);
+  border-radius: 9px;
+  outline: none;
+
+  background: var(--pp-card);
+  color: var(--pp-heading);
+
+  font-size: 13px;
+  cursor: pointer;
+}
+
+.portfolio-year-filter select:focus {
+  border-color: var(--pp-primary);
+}
+
+/* =================================
+   PROJECT GRID
+================================= */
+
+.portfolio-projects-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 28px;
+}
+
+/* =================================
+   EMPTY STATE
+================================= */
+
+.portfolio-empty {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 75px 20px;
+
+  border: 1px dashed var(--pp-border);
+  border-radius: 18px;
+
+  text-align: center;
+}
+
+.portfolio-empty > svg {
+  margin-bottom: 20px;
+  color: var(--pp-primary);
+}
+
+.portfolio-empty h3 {
+  margin: 0 0 10px;
+  color: var(--pp-heading);
+  font-size: 21px;
+}
+
+.portfolio-empty p {
+  color: var(--pp-description);
+  font-size: 13px;
+}
+
+.portfolio-empty button {
+  margin-top: 12px;
+  padding: 11px 18px;
+
+  border: 0;
+  border-radius: 8px;
+
+  background: var(--pp-primary);
+  color: white;
+
+  font-weight: 700;
+  cursor: pointer;
+}
+
+/* =================================
+   LOAD MORE
+================================= */
+
+.portfolio-load-more {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: 60px;
+}
+
+.portfolio-load-more p {
+  margin-bottom: 20px;
+  color: var(--pp-description);
+  font-size: 13px;
+}
+
+.portfolio-load-more button {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+
+  padding: 15px 25px;
+
+  border: 0;
+  border-radius: 10px;
+
+  background: var(--pp-primary);
+  color: #ffffff;
+
+  font-size: 13px;
+  font-weight: 750;
+  cursor: pointer;
+
+  transition: all 0.3s ease;
+}
+
+.portfolio-load-more button:hover {
+  transform: translateY(-3px);
+  background: var(--pp-primary-hover);
+}
+
+/* =================================
+   RESPONSIVE
+================================= */
+
+@media (max-width: 1024px) {
+  .portfolio-projects-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .portfolio-filters {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}
+
+@media (max-width: 640px) {
+  .portfolio-page {
+    padding: 55px 17px 75px;
+  }
+
+  .portfolio-intro {
+    margin-bottom: 50px;
+  }
+
+  .portfolio-intro h1 {
+    font-size: 39px;
+    letter-spacing: -1.8px;
+  }
+
+  .portfolio-intro > p {
+    font-size: 13px;
+  }
+
+  .portfolio-controls {
+    padding: 20px 16px;
+    border-radius: 15px;
+  }
+
+  .portfolio-controls-heading {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 14px;
+  }
+
+  .portfolio-filter-options {
+    gap: 7px;
+  }
+
+  .portfolio-filter-button {
+    padding: 9px 12px;
+    font-size: 11px;
+  }
+
+  .portfolio-year-filter,
+  .portfolio-year-filter select {
+    width: 100%;
+  }
+
+  .portfolio-projects-grid {
+    grid-template-columns: 1fr;
+    gap: 22px;
+  }
+}
