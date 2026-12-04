@@ -37,9 +37,9 @@ export default function About() {
   return (
     <section
       id="about"
-      className="about-section rounded-xl my-5 px-5 py-24 transition-colors duration-300 sm:px-8 lg:px-10"
+      className="about-section rounded-xl mx-3 my-5 px-5 py-16 transition-colors duration-300 sm:px-8 lg:mx-0 lg:px-10  lg:py-24"
     >
-      <div className="mx-auto max-w-[1280px]">
+      <div className="mx-auto max-w-[1280px] ">
         {/* Section Heading */}
         <div className="mb-16">
           <p

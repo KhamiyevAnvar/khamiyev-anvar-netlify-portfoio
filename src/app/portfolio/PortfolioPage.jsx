@@ -86,7 +86,7 @@ export default function PortfolioPage() {
 
           <div className="portfolio-total">
             <FolderOpen size={19} />
-            <strong>{projects.length}+</strong>
+            <strong>{projects.length}</strong>
             <span>Projects</span>
           </div>
         </section>

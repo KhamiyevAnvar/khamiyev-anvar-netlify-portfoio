@@ -29,12 +29,12 @@ const socialLinks = [
   {
     icon: FaGithub,
     label: "GitHub",
-    href: "https://github.com/yourusername",
+    href: "https://github.com/KhamiyevAnvar",
   },
   {
     icon: FaLinkedin,
     label: "LinkedIn",
-    href: "https://linkedin.com/in/yourusername",
+    href: "https://az.linkedin.com/in/anvarkhamiyev",
   },
 ];
 

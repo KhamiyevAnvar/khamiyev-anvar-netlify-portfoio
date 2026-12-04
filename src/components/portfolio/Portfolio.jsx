@@ -11,7 +11,7 @@ export default function Portfolio() {
   return (
     <section
       id="portfolio"
-      className="portfolio-section my-5 rounded-[28px] w-full px-5 py-24 sm:px-8 lg:px-10"
+      className="portfolio-section my-5 rounded-[28px] w-full px-5 py-12 sm:px-8 lg:px-10 lg:py-24"
     >
       <div className="mx-auto  max-w-[1280px]">
         {/* Heading */}
@@ -32,9 +32,11 @@ export default function Portfolio() {
 
         {/* Project Cards */}
         <div className="grid gap-8 md:grid-cols-2 lg:grid-cols-3">
-          {projects.slice(0, 3).map((project) => (
-            <ProjectCard key={project.id} project={project} />
-          ))}
+          {projects
+            .filter((project) => project.featured === true)
+            .map((project) => (
+              <ProjectCard key={project.id} project={project} />
+            ))}
         </div>
 
         {/* Load More Projects */}

@@ -58,7 +58,7 @@ export default function Skills() {
   return (
     <section
       id="skills"
-      className="skills-section my-5 rounded-[28px] px-5 py-24 sm:px-8 lg:px-10"
+      className="skills-section my-5 rounded-[28px] px-5 py-12 sm:px-8 lg:px-10 lg:py-24"
     >
       <div className="mx-auto max-w-[1280px]">
         {/* Heading */}

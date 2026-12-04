@@ -4,7 +4,7 @@ import "./hero.css";
 
 export default function Hero() {
   return (
-    <section className="hero-section relative flex min-h-[calc(100svh-84px)] w-full items-center overflow-hidden px-5 py-20 transition-colors duration-300 sm:px-8 lg:px-10">
+    <section className="hero-section relative flex min-h-[calc(100svh-84px)] w-full items-center overflow-hidden px-5 py-10 transition-colors duration-300 sm:px-8 lg:px-10 lg:py-20">
       {/* Animated Background */}
       <div className="pointer-events-none absolute inset-0 overflow-hidden">
         <div className="hero-grid absolute inset-0 opacity-[0.035] dark:opacity-[0.07]" />
