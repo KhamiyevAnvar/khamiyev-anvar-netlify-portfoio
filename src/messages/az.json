@@ -6,8 +6,143 @@
     "portfolio": "Portfel",
     "contact": "Əlaqə"
   },
-  "Home": {
-    "title": "Ana səhifə",
-    "description": "Xoş gəlmisiniz"
+  "Hero": {
+    "availability": "YENİ İŞ İMKANLARINA AÇIĞAM",
+    "greeting": "Salam! Mənim adım Anvardır",
+    "headingFirst": "Mən yaradıram",
+    "headingSecond": "rəqəmsal",
+    "headingThird": "təcrübələr.",
+    "role": "Mən Frontend Developerəm",
+    "description": "Müasir, adaptiv və interaktiv veb təcrübələr yaradıram. Təmiz koda, düşünülmüş dizayna və istifadəçilər üçün dəyər yaradan rəqəmsal məhsullar hazırlamağa fokuslanıram.",
+    "hireMe": "Mənimlə Əlaqə",
+    "viewProjects": "Layihələrə Bax",
+    "technologiesTitle": "İSTİFADƏ ETDİYİM TEXNOLOGİYALAR",
+    "codeCard": {
+      "passion": "Rəqəmsal təcrübələr yaratmaq",
+      "footer": "Daim yeni layihələr üzərində işləyirəm."
+    },
+    "floating": {
+      "creative": "İdeyaları reallığa çevirirəm"
+    }
+  },
+  "About": {
+    "subtitle": "Məni Daha Yaxından Tanıyın",
+    "title": "Haqqımda",
+    "titleHighlight": ".",
+    "heading": "Rəqəmsal təcrübələr yaratmağa",
+    "headingHighlight": "böyük marağım var.",
+    "intro": "Salam! Mən Ənvər Xamiyev. Müasir, adaptiv və istifadəçi dostu veb-saytlar yaratmağı sevən Frontend Developerəm.",
+    "description": "Təmiz kodu düşünülmüş dizaynla birləşdirərək həm funksional, həm də vizual cəhətdən cəlbedici rəqəmsal təcrübələr yaratmağa fokuslanıram. Daim yeni texnologiyaları araşdırır və proqramlaşdırma bacarıqlarımı təkmilləşdirirəm.",
+    "button": "Gəlin Birlikdə İşləyək",
+    "highlights": [
+      {
+        "title": "Təmiz Kod",
+        "description": "Dəstəklənməsi asan və təkrar istifadə edilə bilən kod yazmaq."
+      },
+      {
+        "title": "Adaptiv Dizayn",
+        "description": "Hər ekran ölçüsünə uyğun istifadəçi təcrübəsi yaratmaq."
+      },
+      {
+        "title": "Yaradıcı Düşüncə",
+        "description": "İdeyaları praktik həllərə çevirmək."
+      },
+      {
+        "title": "Davamlı İnkişaf",
+        "description": "Daim öyrənmək və bacarıqlarımı təkmilləşdirmək."
+      }
+    ],
+    "qualities": [
+      {
+        "number": "01",
+        "label": "Yaradıcı Düşüncə Tərzi"
+      },
+      {
+        "number": "02",
+        "label": "Təmiz Kodlaşdırma"
+      },
+      {
+        "number": "03",
+        "label": "Müasir Texnologiyalar"
+      },
+      {
+        "number": "04",
+        "label": "Daim Öyrənmək"
+      }
+    ]
+  },
+  "Contact": {
+    "subtitle": "MƏNİMLƏ ƏLAQƏ SAXLAYIN",
+
+    "heading": "Gəlin birlikdə",
+    "headingHighlight": "işləyək.",
+    "description": "Ağlınızda hər hansı layihə var və ya sadəcə salam demək istəyirsiniz? Mənimlə əlaqə saxlamaqdan çəkinməyin. Yeni layihələr, yaradıcı ideyalar və əməkdaşlıq imkanlarını müzakirə etməyə hər zaman açığam.",
+    "findMeSocial": "Məni sosial şəbəkələrdə izləyin",
+    "sendEmail": "Mənə E-poçt Göndərin",
+    "copyright": " Anvar. Bütün hüquqlar qorunur.",
+    "contactInfo": {
+      "email": "E-poçt",
+      "location": "Məkan",
+      "phone": "Telefon"
+    },
+    "socialLinks": {
+      "github": "GitHub",
+      "linkedin": "LinkedIn"
+    },
+    "footer": {
+      "description": "Müasir, adaptiv və istifadəçi dostu rəqəmsal təcrübələr yaradıram.",
+      "navigationTitle": "Sürətli Keçidlər",
+      "socialTitle": "Məni İzləyin",
+      "copyright": "Bütün hüquqlar qorunur.",
+      "madeWith": "Anvar tərəfindən həvəslə hazırlanıb."
+    },
+    "footerLinks": {
+      "home": "Ana səhifə",
+      "about": "Haqqımda",
+      "skills": "Bacarıqlar",
+      "portfolio": "Portfolio",
+      "contact": "Əlaqə"
+    }
+  },
+  "Skills": {
+    "subtitle": "İxtisaslaşdığım Sahələr",
+    "title": "Bacarıqlar",
+    "titleHighlight": " və Təcrübə.",
+    "description": "Müasir, funksional və istifadəçi dostu rəqəmsal təcrübələr yaratmaq üçün istifadə etdiyim texnologiyalar və alətlər.",
+
+    "groups": [
+      {
+        "title": "Frontend Proqramlaşdırma",
+        "description": "Müasir və adaptiv istifadəçi interfeyslərinin hazırlanması."
+      },
+      {
+        "title": "Backend Proqramlaşdırma",
+        "description": "Server tərəfli tətbiqlərin və API-lərin hazırlanması."
+      },
+      {
+        "title": "Alətlər və Texnologiyalar",
+        "description": "Gündəlik proqramlaşdırma prosesimdə istifadə etdiyim alətlər."
+      }
+    ],
+
+    "otherStrengths": "Digər Bacarıqlar",
+    "otherDescription": "Proqramlaşdırma dilləri və framework-lərdən əlavə.",
+
+    "additionalSkills": [
+      "Adaptiv Dizayn",
+      "Mobil Əvvəlcə Yanaşması",
+      "Versiya İdarəetməsi",
+      "UI / UX Prinsipləri",
+      "API İnteqrasiyası",
+      "Komponent Arxitekturası"
+    ]
+  },
+  "PortfolioSection": {
+    "subtitle": "Son İşlərim",
+    "title": "Seçilmiş",
+    "titleHighlight": "Layihələr.",
+    "description": "Bunlar veb proqramlaşdırma sahəsində bacarıq və təcrübəmi nümayiş etdirən, üzərində işlədiyim layihələrdən bəziləridir.",
+    "loadDescription": "Daha çox işimi görmək istəyirsiniz? Əlavə layihələrimi, ideyalarımı və yaradıcı həllərimi kəşf etmək üçün tam portfolio səhifəmə keçid edin.",
+    "loadButton": "Daha Çox Layihə"
   }
 }

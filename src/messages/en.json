@@ -6,8 +6,142 @@
     "portfolio": "Portfolio",
     "contact": "Contact"
   },
-  "Home": {
-    "title": "Home page",
-    "description": "Welcome"
+  "Hero": {
+    "availability": "AVAILABLE FOR OPPORTUNITIES",
+    "greeting": "Hello! My name is Anvar",
+    "headingFirst": "I build",
+    "headingSecond": "digital",
+    "headingThird": "experiences.",
+    "role": "I'm a Frontend Developer",
+    "description": "I create modern, responsive and interactive web experiences. I focus on clean code, thoughtful design and building digital products that make an impact.",
+    "hireMe": "Hire Me",
+    "viewProjects": "View Projects",
+    "technologiesTitle": "TECHNOLOGIES I WORK WITH",
+    "codeCard": {
+      "passion": "Creating experiences",
+      "footer": "Always building something."
+    },
+    "floating": {
+      "creative": "Turning ideas into reality"
+    }
+  },
+  "About": {
+    "subtitle": "Get To Know Me",
+    "title": "About",
+    "titleHighlight": "Me.",
+    "heading": "Passionate about building",
+    "headingHighlight": "digital experiences.",
+    "intro": "Hello! I'm Anvar Khamiyev, a Frontend Developer who enjoys creating modern, responsive and user-friendly websites.",
+    "description": "I focus on combining clean code with thoughtful design to build digital experiences that are both functional and visually appealing. I'm always exploring new technologies and improving my development skills.",
+    "button": "Let's Work Together",
+    "highlights": [
+      {
+        "title": "Clean Code",
+        "description": "Writing maintainable and reusable code."
+      },
+      {
+        "title": "Responsive Design",
+        "description": "Creating experiences for every screen."
+      },
+      {
+        "title": "Creative Thinking",
+        "description": "Turning ideas into practical solutions."
+      },
+      {
+        "title": "Continuous Growth",
+        "description": "Always learning and improving my skills."
+      }
+    ],
+    "qualities": [
+      {
+        "number": "01",
+        "label": "Creative Mindset"
+      },
+      {
+        "number": "02",
+        "label": "Clean Development"
+      },
+      {
+        "number": "03",
+        "label": "Modern Technologies"
+      },
+      {
+        "number": "04",
+        "label": "Always Learning"
+      }
+    ]
+  },
+  "Contact": {
+    "subtitle": "GET IN TOUCH",
+    "heading": "Let's work",
+    "headingHighlight": "together.",
+    "description": "Have a project in mind or just want to say hello? Feel free to reach out. I'm always open to discussing new projects, creative ideas and opportunities.",
+    "findMeSocial": "Find me on social media",
+    "sendEmail": "Send Me an Email",
+    "copyright": " Anvar. All rights reserved.",
+    "contactInfo": {
+      "email": "Email",
+      "location": "Location",
+      "phone": "Phone"
+    },
+    "socialLinks": {
+      "github": "GitHub",
+      "linkedin": "LinkedIn"
+    },
+    "footer": {
+      "description": "Building modern, responsive and user-friendly digital experiences.",
+      "navigationTitle": "Quick Links",
+      "socialTitle": "Follow Me",
+      "copyright": "All rights reserved.",
+      "madeWith": "Made with passion by Anvar."
+    },
+    "footerLinks": {
+      "home": "Home",
+      "about": "About",
+      "skills": "Skills",
+      "portfolio": "Portfolio",
+      "contact": "Contact"
+    }
+  },
+  "Skills": {
+    "subtitle": "My Expertise",
+    "title": "Skills",
+    "titleHighlight": "& Expertise.",
+    "description": "The technologies and tools I use to build modern, functional and user-friendly digital experiences.",
+
+    "groups": [
+      {
+        "title": "Frontend Development",
+        "description": "Building modern and responsive user interfaces."
+      },
+      {
+        "title": "Backend Development",
+        "description": "Developing server-side applications and APIs."
+      },
+      {
+        "title": "Tools & Technologies",
+        "description": "Tools I use in my daily development workflow."
+      }
+    ],
+
+    "otherStrengths": "Other Strengths",
+    "otherDescription": "Beyond programming languages and frameworks.",
+
+    "additionalSkills": [
+      "Responsive Design",
+      "Mobile First",
+      "Version Control",
+      "UI / UX Principles",
+      "API Integration",
+      "Component Architecture"
+    ]
+  },
+  "PortfolioSection": {
+    "subtitle": "My Recent Work",
+    "title": "Selected",
+    "titleHighlight": "Projects.",
+    "description": "Here are some of the projects I have worked on, showcasing my skills and experience in web development.",
+    "loadDescription": "Want to see more of my work? Explore my full portfolio to discover more projects, ideas and creative solutions.",
+    "loadButton": "Load More Projects"
   }
 }

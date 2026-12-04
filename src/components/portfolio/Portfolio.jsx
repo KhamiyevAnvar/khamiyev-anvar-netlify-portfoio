@@ -6,8 +6,10 @@ import { ExternalLink, ArrowUpRight, Code2 } from "lucide-react";
 import projects from "@/data/projects";
 import "./portfolio.css";
 import ProjectCard from "./ProjectCard";
+import { useTranslations } from "next-intl";
 
 export default function Portfolio() {
+  const t = useTranslations("PortfolioSection");
   return (
     <section
       id="portfolio"
@@ -17,16 +19,16 @@ export default function Portfolio() {
         {/* Heading */}
         <div className="mb-16">
           <p className="portfolio-subtitle mb-3 text-sm font-bold uppercase tracking-[3px]">
-            My Recent Work
+            {t("subtitle")}
           </p>
 
           <h2 className="portfolio-heading text-4xl font-extrabold tracking-tight sm:text-5xl">
-            Selected <span className="portfolio-highlight">Projects.</span>
+            {t("title")}{" "}
+            <span className="portfolio-highlight"> {t("titleHighlight")}</span>
           </h2>
 
           <p className="portfolio-description mt-5 max-w-[600px] text-base leading-8">
-            Here are some of the projects I have worked on, showcasing my skills
-            and experience in web development.
+            {t("description")}
           </p>
         </div>
 
@@ -42,15 +44,14 @@ export default function Portfolio() {
         {/* Load More Projects */}
         <div className="portfolio-load-more mt-16 flex flex-col items-center text-center">
           <p className="portfolio-load-description mb-5 max-w-md text-sm leading-7">
-            Want to see more of my work? Explore my full portfolio to discover
-            more projects, ideas and creative solutions.
+            {t("loadDescription")}
           </p>
 
           <Link
             href="/portfolio"
             className="portfolio-load-button group inline-flex items-center gap-3 rounded-xl px-7 py-4 text-sm font-bold"
           >
-            Load More Projects
+            {t("loadButton")}
             <ArrowUpRight
               size={18}
               className="transition-transform duration-300 group-hover:translate-x-1 group-hover:-translate-y-1"

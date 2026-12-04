@@ -1,39 +1,16 @@
 import Link from "next/link";
 import { ArrowUpRight, Code2, Monitor, Lightbulb, Rocket } from "lucide-react";
+import { useTranslations } from "next-intl";
 
 import "./about.css";
 
-const highlights = [
-  {
-    icon: Code2,
-    title: "Clean Code",
-    description: "Writing maintainable and reusable code.",
-  },
-  {
-    icon: Monitor,
-    title: "Responsive Design",
-    description: "Creating experiences for every screen.",
-  },
-  {
-    icon: Lightbulb,
-    title: "Creative Thinking",
-    description: "Turning ideas into practical solutions.",
-  },
-  {
-    icon: Rocket,
-    title: "Continuous Growth",
-    description: "Always learning and improving my skills.",
-  },
-];
-
-const qualities = [
-  ["01", "Creative Mindset"],
-  ["02", "Clean Development"],
-  ["03", "Modern Technologies"],
-  ["04", "Always Learning"],
-];
-
+const icons = [Code2, Monitor, Lightbulb, Rocket];
 export default function About() {
+  const t = useTranslations("About");
+
+  const highlights = t.raw("highlights");
+  const qualities = t.raw("qualities");
+
   return (
     <section
       id="about"
@@ -46,14 +23,18 @@ export default function About() {
             className="mb-3 text-sm font-bold uppercase tracking-[3px]"
             style={{ color: "var(--about-primary)" }}
           >
-            Get To Know Me
+            {/* Get To Know Me */}
+            {t("subtitle")}
           </p>
 
           <h2
             className="text-4xl font-extrabold tracking-tight sm:text-5xl"
             style={{ color: "var(--about-heading)" }}
           >
-            About <span style={{ color: "var(--about-primary)" }}>Me.</span>
+            {t("title")}
+            <span style={{ color: "var(--about-primary)" }}>
+              {t("titleHighlight")}
+            </span>
           </h2>
         </div>
 
@@ -64,10 +45,10 @@ export default function About() {
               className="mb-6 text-2xl font-bold leading-snug sm:text-3xl"
               style={{ color: "var(--about-heading)" }}
             >
-              Passionate about building
+              {t("heading")}
               <span style={{ color: "var(--about-primary)" }}>
-                {" "}
-                digital experiences.
+                {"  "}
+                {t("headingHighlight")}
               </span>
             </h3>
 
@@ -75,25 +56,21 @@ export default function About() {
               className="mb-5 text-base leading-8"
               style={{ color: "var(--about-description)" }}
             >
-              Hello! I'm Anvar, a Frontend Developer who enjoys creating modern,
-              responsive and user-friendly websites.
+              {t("intro")}
             </p>
 
             <p
               className="mb-8 text-base leading-8"
               style={{ color: "var(--about-description)" }}
             >
-              I focus on combining clean code with thoughtful design to build
-              digital experiences that are both functional and visually
-              appealing. I'm always exploring new technologies and improving my
-              development skills.
+              {t("description")}
             </p>
 
             <Link
               href="/#contact"
               className="about-button group inline-flex items-center gap-3 rounded-xl px-6 py-4 text-sm font-semibold"
             >
-              Let's Work Together
+              {t("button")}
               <ArrowUpRight
                 size={18}
                 className="transition-transform duration-300 group-hover:translate-x-1 group-hover:-translate-y-1"
@@ -103,8 +80,8 @@ export default function About() {
 
           {/* Right Highlights */}
           <div className="grid grid-cols-1 gap-4 sm:grid-cols-2">
-            {highlights.map((item) => {
-              const Icon = item.icon;
+            {highlights.map((item, index) => {
+              const Icon = icons[index];
 
               return (
                 <div
@@ -139,20 +116,20 @@ export default function About() {
           className="mt-20 grid grid-cols-2 gap-6 border-t pt-10 sm:grid-cols-4"
           style={{ borderColor: "var(--about-border)" }}
         >
-          {qualities.map(([number, label]) => (
-            <div key={number}>
+          {qualities.map((item) => (
+            <div key={item.number}>
               <p
                 className="mb-2 text-2xl font-extrabold"
                 style={{ color: "var(--about-primary)" }}
               >
-                {number}
+                {item.number}
               </p>
 
               <p
                 className="text-sm font-semibold"
                 style={{ color: "var(--about-description)" }}
               >
-                {label}
+                {item.label}
               </p>
             </div>
           ))}

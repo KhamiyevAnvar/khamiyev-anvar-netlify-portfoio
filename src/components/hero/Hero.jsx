@@ -1,8 +1,10 @@
 import Link from "next/link";
 import { ArrowUpRight, Code2 } from "lucide-react";
+import { useTranslations } from "next-intl";
 import "./hero.css";
 
 export default function Hero() {
+  const t = useTranslations("Hero");
   return (
     <section className="hero-section relative flex min-h-[calc(100svh-84px)] w-full items-center overflow-hidden px-5 py-10 transition-colors duration-300 sm:px-8 lg:px-10 lg:py-20">
       {/* Animated Background */}
@@ -63,7 +65,7 @@ export default function Hero() {
               className="text-xs font-semibold tracking-wide"
               style={{ color: "var(--hero-role)" }}
             >
-              AVAILABLE FOR OPPORTUNITIES
+              {t("availability")}
             </span>
           </div>
 
@@ -72,18 +74,18 @@ export default function Hero() {
             className="mb-4 text-base font-semibold tracking-wide"
             style={{ color: "var(--hero-text)" }}
           >
-            Hello! My name is Anvar
+            {t("greeting")}
           </p>
 
           <h1
             className="text-[42px] font-extrabold leading-[1.12] tracking-[-2px] sm:text-6xl lg:text-[76px] lg:tracking-[-4px]"
             style={{ color: "var(--hero-heading)" }}
           >
-            I build
+            {t("headingFirst")}
             <span className="block" style={{ color: "var(--hero-primary)" }}>
-              digital
+              {t("headingSecond")}
             </span>
-            experiences.
+            {t("headingThird")}
           </h1>
 
           {/* Role */}
@@ -97,7 +99,7 @@ export default function Hero() {
               className="text-lg font-semibold tracking-[-0.4px] sm:text-xl"
               style={{ color: "var(--hero-role)" }}
             >
-              I'm a Frontend Developer
+              {t("role")}
             </h2>
           </div>
 
@@ -106,9 +108,7 @@ export default function Hero() {
             className="mt-6 max-w-[570px] text-[15px] leading-8 sm:text-base"
             style={{ color: "var(--hero-text)" }}
           >
-            I create modern, responsive and interactive web experiences. I focus
-            on clean code, thoughtful design and building digital products that
-            make an impact.
+            {t("description")}
           </p>
 
           {/* Buttons */}
@@ -117,7 +117,7 @@ export default function Hero() {
               href="/#contact"
               className="hero-button group inline-flex items-center gap-3 rounded-xl px-7 py-4 text-sm font-semibold text-white transition-all duration-300 hover:-translate-y-1"
             >
-              Hire Me
+              {t("hireMe")}
               <ArrowUpRight
                 size={18}
                 className="transition-transform duration-300 group-hover:translate-x-1 group-hover:-translate-y-1"
@@ -133,7 +133,7 @@ export default function Hero() {
                 color: "var(--hero-heading)",
               }}
             >
-              View Projects
+              {t("viewProjects")}
               <ArrowUpRight
                 size={18}
                 className="transition-transform duration-300 group-hover:translate-x-1 group-hover:-translate-y-1"
@@ -150,7 +150,7 @@ export default function Hero() {
               className="mb-4 text-[11px] font-bold tracking-[2px]"
               style={{ color: "var(--hero-muted)" }}
             >
-              TECHNOLOGIES I WORK WITH
+              {t("technologiesTitle")}
             </p>
 
             <div className="flex flex-wrap items-center gap-x-7 gap-y-3">
@@ -246,7 +246,7 @@ export default function Hero() {
                 <span style={{ color: "var(--hero-code-green)" }}>passion</span>
                 <span style={{ color: "var(--hero-text)" }}>: </span>
                 <span style={{ color: "var(--hero-code-orange)" }}>
-                  &quot;Creating experiences&quot;
+                  &quot;{t("codeCard.passion")}&quot;
                 </span>
                 ,
               </p>
@@ -270,7 +270,7 @@ export default function Hero() {
                 className="text-xs font-medium"
                 style={{ color: "var(--hero-text)" }}
               >
-                Always building something.
+                {t("codeCard.footer")}
               </span>
               <span
                 className="h-2 w-2 animate-pulse rounded-full"
@@ -306,7 +306,7 @@ export default function Hero() {
               className="text-xs font-bold"
               style={{ color: "var(--hero-role)" }}
             >
-              ✦ Turning ideas into reality
+              ✦ {t("floating.creative")}
             </p>
           </div>
         </div>
