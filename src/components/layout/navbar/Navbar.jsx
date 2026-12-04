@@ -2,23 +2,27 @@
 
 import { useEffect, useState } from "react";
 import Link from "next/link";
-import { usePathname } from "next/navigation";
+import { useTranslations } from "next-intl";
+// import { usePathname } from "next/navigation";
 import { Menu, X, ArrowUpRight, ChevronDown, Sun, Moon } from "lucide-react";
-
-const navigation = [
-  { label: "Home", href: "/" },
-  { label: "About", href: "/#about" },
-  { label: "Skills", href: "/#skills" },
-  { label: "Portfolio", href: "/portfolio" },
-  { label: "Contact", href: "/#contact" },
-];
+import { useLocale } from "next-intl";
+import { usePathname, useRouter } from "@/i18n/navigation";
 
 export default function Navbar() {
-  const pathname = usePathname();
+  // const pathname = usePathname();
 
   const [menuOpen, setMenuOpen] = useState(false);
-  const [language, setLanguage] = useState("EN");
+
+  // language
+  const locale = useLocale();
+  const router = useRouter();
+  const pathname = usePathname();
+
+  const language = locale.toUpperCase();
+
   const [languageOpen, setLanguageOpen] = useState(false);
+
+  // mode
   const [darkMode, setDarkMode] = useState(true);
 
   const closeMenu = () => setMenuOpen(false);
@@ -34,6 +38,16 @@ export default function Navbar() {
   useEffect(() => {
     document.documentElement.classList.toggle("dark", darkMode);
   }, [darkMode]);
+
+  const t = useTranslations("Navbar");
+
+  const navigation = [
+    { label: t("home"), href: "/" },
+    { label: t("about"), href: "/#about" },
+    { label: t("skills"), href: "/#skills" },
+    { label: t("portfolio"), href: "/portfolio" },
+    { label: t("contact"), href: "/#contact" },
+  ];
 
   return (
     <header className="sticky top-0 z-[100] w-full border-b border-[#edf0f7] bg-white/90 backdrop-blur-2xl transition-colors duration-300 dark:border-[#252b3b] dark:bg-dark/95">
@@ -66,7 +80,9 @@ export default function Navbar() {
             </Link>
           ))}
         </nav>
+        {/*  */}
 
+        {/*  */}
         {/* Actions */}
         <div className="hidden items-center gap-6 lg:flex">
           {/* Theme Toggle */}
@@ -86,6 +102,7 @@ export default function Navbar() {
               className="flex cursor-pointer items-center gap-1.5 px-1 py-2 text-[13px] font-semibold text-[#344054] dark:text-[#e2e8f0]"
             >
               {language}
+
               <ChevronDown
                 size={14}
                 className={`transition-transform ${
@@ -96,20 +113,26 @@ export default function Navbar() {
 
             {languageOpen && (
               <div className="absolute right-0 top-[calc(100%+12px)] min-w-[145px] rounded-xl border border-[#edf0f7] bg-white p-1.5 shadow-xl dark:border-[#343c50] dark:bg-[#1c2536]">
-                {["EN", "AZ"].map((lang) => (
+                {[
+                  { code: "en", label: "English" },
+                  { code: "az", label: "Azərbaycan" },
+                ].map((lang) => (
                   <button
-                    key={lang}
+                    key={lang.code}
                     onClick={() => {
-                      setLanguage(lang);
+                      router.replace(pathname, {
+                        locale: lang.code,
+                      });
+
                       setLanguageOpen(false);
                     }}
                     className={`block w-full cursor-pointer rounded-lg px-3 py-2.5 text-left text-sm transition-colors ${
-                      language === lang
+                      locale === lang.code
                         ? "bg-[#f5f7ff] text-primary dark:bg-[#293651] dark:text-[#7895ff]"
                         : "text-muted hover:bg-[#f5f7ff] hover:text-primary dark:text-[#cbd5e1] dark:hover:bg-[#293651] dark:hover:text-[#7895ff]"
                     }`}
                   >
-                    {lang === "EN" ? "English" : "Azərbaycan"}
+                    {lang.label}
                   </button>
                 ))}
               </div>

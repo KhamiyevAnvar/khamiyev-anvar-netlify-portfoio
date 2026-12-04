@@ -1,0 +1,13 @@
+{
+  "Navbar": {
+    "home": "Ana səhifə",
+    "about": "Haqqımızda",
+    "skills": "Bacarıqlar",
+    "portfolio": "Portfel",
+    "contact": "Əlaqə"
+  },
+  "Home": {
+    "title": "Ana səhifə",
+    "description": "Xoş gəlmisiniz"
+  }
+}
