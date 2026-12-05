@@ -14,15 +14,6 @@ import { useTranslations } from "next-intl";
 
 import "./skills.css";
 
-// const additionalSkills = [
-//   { icon: Monitor, title: "Responsive Design" },
-//   { icon: Smartphone, title: "Mobile First" },
-//   { icon: GitBranch, title: "Version Control" },
-//   { icon: Palette, title: "UI / UX Principles" },
-//   { icon: Server, title: "API Integration" },
-//   { icon: Layers, title: "Component Architecture" },
-// ];
-
 export default function Skills() {
   const t = useTranslations("Skills");
 

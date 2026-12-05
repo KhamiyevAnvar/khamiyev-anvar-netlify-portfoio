@@ -1,12 +1,13 @@
 "use client";
 
 import { useEffect, useState } from "react";
-import Link from "next/link";
+// import Link from "next/link";
 import { useTranslations } from "next-intl";
 // import { usePathname } from "next/navigation";
 import { Menu, X, ArrowUpRight, ChevronDown, Sun, Moon } from "lucide-react";
 import { useLocale } from "next-intl";
-import { usePathname, useRouter } from "@/i18n/navigation";
+import { Link, usePathname, useRouter } from "@/i18n/navigation";
+import { routing } from "@/i18n/routing";
 
 export default function Navbar() {
   // const pathname = usePathname();
@@ -27,6 +28,14 @@ export default function Navbar() {
 
   const closeMenu = () => setMenuOpen(false);
 
+  const changeLanguage = (lang, closeMenu = false) => {
+    router.replace(pathname, { locale: lang });
+
+    if (closeMenu) {
+      setLanguageOpen(false);
+    }
+  };
+
   const isActive = (href) => {
     if (href === "/") return pathname === "/";
     if (href === "/portfolio") {
@@ -38,6 +47,25 @@ export default function Navbar() {
   useEffect(() => {
     document.documentElement.classList.toggle("dark", darkMode);
   }, [darkMode]);
+
+  useEffect(() => {
+    if (pathname !== "/") return;
+
+    const hash = window.location.hash;
+
+    if (!hash) return;
+
+    const timer = setTimeout(() => {
+      const element = document.querySelector(hash);
+
+      element?.scrollIntoView({
+        behavior: "smooth",
+        block: "start",
+      });
+    }, 300);
+
+    return () => clearTimeout(timer);
+  }, [pathname]);
 
   const t = useTranslations("Navbar");
 
@@ -85,15 +113,6 @@ export default function Navbar() {
         {/*  */}
         {/* Actions */}
         <div className="hidden items-center gap-6 lg:flex">
-          {/* Theme Toggle */}
-          <button
-            onClick={() => setDarkMode(!darkMode)}
-            aria-label="Toggle dark mode"
-            className="flex h-9 w-9 cursor-pointer items-center justify-center rounded-full border border-[#edf0f7] bg-[#f5f7ff] text-primary transition-all duration-200 hover:bg-primary hover:text-white dark:border-[#343c50] dark:bg-[#202a3d] dark:text-[#fbbf24] dark:hover:bg-primary dark:hover:text-white"
-          >
-            {darkMode ? <Sun size={17} /> : <Moon size={17} />}
-          </button>
-
           {/* Language */}
           <div className="relative">
             <button
@@ -119,13 +138,7 @@ export default function Navbar() {
                 ].map((lang) => (
                   <button
                     key={lang.code}
-                    onClick={() => {
-                      router.replace(pathname, {
-                        locale: lang.code,
-                      });
-
-                      setLanguageOpen(false);
-                    }}
+                    onClick={() => changeLanguage(lang.code, true)}
                     className={`block w-full cursor-pointer rounded-lg px-3 py-2.5 text-left text-sm transition-colors ${
                       locale === lang.code
                         ? "bg-[#f5f7ff] text-primary dark:bg-[#293651] dark:text-[#7895ff]"
@@ -139,14 +152,23 @@ export default function Navbar() {
             )}
           </div>
 
+          {/* Theme Toggle */}
+          <button
+            onClick={() => setDarkMode(!darkMode)}
+            aria-label="Toggle dark mode"
+            className="flex h-9 w-9 cursor-pointer items-center justify-center rounded-full border border-[#edf0f7] bg-[#f5f7ff] text-primary transition-all duration-200 hover:bg-primary hover:text-white dark:border-[#343c50] dark:bg-[#202a3d] dark:text-[#fbbf24] dark:hover:bg-primary dark:hover:text-white"
+          >
+            {darkMode ? <Sun size={17} /> : <Moon size={17} />}
+          </button>
+
           {/* Contact CTA */}
-          <Link
+          {/* <Link
             href="/#contact"
             className="inline-flex items-center justify-center gap-2.5 rounded-lg bg-dark px-5 py-[13px] text-[13px] font-semibold text-white transition-all duration-200 hover:-translate-y-0.5 hover:bg-primary dark:bg-primary dark:hover:bg-[#5b7cff]"
           >
             Lets Talk
             <ArrowUpRight size={16} />
-          </Link>
+          </Link> */}
         </div>
 
         {/* Mobile Toggle */}
@@ -181,12 +203,24 @@ export default function Navbar() {
             </Link>
           ))}
 
-          {/* Mobile Theme Toggle */}
-          <div className="flex items-center justify-between border-b border-[#f0f2f5] py-4 dark:border-[#252b3b]">
-            <span className="text-sm font-medium text-[#344054] dark:text-[#cbd5e1]">
-              Appearance
-            </span>
-
+          <div className="flex justify-between gap-3 pt-5">
+            {/* Mobile Language */}
+            <div className="flex gap-3">
+              {routing.locales.map((lang) => (
+                <button
+                  key={lang}
+                  onClick={() => changeLanguage(lang)}
+                  className={`cursor-pointer rounded-md border px-4 py-2 text-sm ${
+                    locale === lang
+                      ? "border-primary bg-[#f5f7ff] text-primary dark:border-primary dark:bg-[#293651] dark:text-[#7895ff]"
+                      : "border-[#edf0f7] bg-white text-[#344054] dark:border-[#343c50] dark:bg-[#1c2536] dark:text-[#cbd5e1]"
+                  }`}
+                >
+                  {lang.toUpperCase()}
+                </button>
+              ))}
+            </div>
+            {/* Mobile Theme Toggle */}
             <button
               onClick={() => setDarkMode(!darkMode)}
               aria-label="Toggle dark mode"
@@ -195,23 +229,6 @@ export default function Navbar() {
               {darkMode ? <Sun size={16} /> : <Moon size={16} />}
               {darkMode ? "Light Mode" : "Dark Mode"}
             </button>
-          </div>
-
-          {/* Mobile Language */}
-          <div className="flex gap-3 pt-5">
-            {["EN", "AZ"].map((lang) => (
-              <button
-                key={lang}
-                onClick={() => setLanguage(lang)}
-                className={`cursor-pointer rounded-md border px-4 py-2 text-sm ${
-                  language === lang
-                    ? "border-primary bg-[#f5f7ff] text-primary dark:border-primary dark:bg-[#293651] dark:text-[#7895ff]"
-                    : "border-[#edf0f7] bg-white text-[#344054] dark:border-[#343c50] dark:bg-[#1c2536] dark:text-[#cbd5e1]"
-                }`}
-              >
-                {lang}
-              </button>
-            ))}
           </div>
         </nav>
       </div>

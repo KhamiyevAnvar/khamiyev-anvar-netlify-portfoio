@@ -97,7 +97,7 @@ export default function Contact() {
   return (
     <footer
       id="contact"
-      className="contact-section mt-5 px-5   rounded-t-[32px] lg:px-10 xl:px-0"
+      className="scroll-mt-[100px] contact-section mt-5 px-5   rounded-t-[32px] lg:px-10 xl:px-0"
     >
       <div className="mx-auto w-full max-w-[1280px] ">
         {/* Contact Content */}
