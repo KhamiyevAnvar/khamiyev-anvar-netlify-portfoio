@@ -98,7 +98,7 @@ export default function Contact() {
     <footer id="contact" className="contact-section mt-5 rounded-t-[32px]">
       <div className="mx-auto w-full max-w-[1280px] ">
         {/* Contact Content */}
-        <div className="grid gap-14 py-20 lg:grid-cols-[1fr_0.85fr] lg:py-24">
+        <div className="grid gap-14 px-5 py-20 lg:grid-cols-[1fr_0.85fr] lg:px-0 lg:py-24 ">
           {/* Left Content */}
           <div>
             <p className="contact-eyebrow mb-4">{t("subtitle")}</p>
