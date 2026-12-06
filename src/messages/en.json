@@ -143,5 +143,26 @@
     "description": "Here are some of the projects I have worked on, showcasing my skills and experience in web development.",
     "loadDescription": "Want to see more of my work? Explore my full portfolio to discover more projects, ideas and creative solutions.",
     "loadButton": "Load More Projects"
+  },
+  "PortfolioPage": {
+    "introLabel": "MY PORTFOLIO",
+    "title": "My Selected",
+    "titleHighlight": " Projects.",
+    "description": "A collection of projects, ideas and experiences built with modern web technologies.",
+    "projects": "Projects",
+    "exploreTitle": "Explore My Work",
+    "exploreDescription": "Find projects by technology or development year.",
+    "projectsFound": "Projects Found",
+    "noProjects": "No Projects Found",
+    "noProjectsDescription": "There are no projects matching your selected filters.",
+    "clearFilters": "Clear Filters",
+    "showing": "Showing",
+    "of": "of",
+    "projectsLoad": "projects",
+    "loadMore": "Load More Projects",
+
+    "filterTitle": "Technologies",
+    "filterYear": "Project year",
+    "filterAllYear": "All Years"
   }
 }

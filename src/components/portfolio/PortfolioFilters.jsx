@@ -1,4 +1,5 @@
 "use client";
+import { useTranslations } from "next-intl";
 
 const technologies = ["All", "Next.js", "React.js", "JavaScript", "HTML & CSS"];
 
@@ -9,11 +10,13 @@ export default function PortfolioFilters({
   setSelectedYear,
   years,
 }) {
+  const t = useTranslations("PortfolioPage");
+
   return (
     <div className="portfolio-filters">
       {/* Technology Filter */}
       <div className="portfolio-filter-group">
-        <h3>Technologies</h3>
+        <h3>{t("filterTitle")}</h3>
 
         <div className="portfolio-filter-options">
           {technologies.map((tech) => (
@@ -35,14 +38,14 @@ export default function PortfolioFilters({
 
       {/* Year Filter */}
       <div className="portfolio-filter-group portfolio-year-filter">
-        <h3>Project Year</h3>
+        <h3>{t("filterYear")}</h3>
 
         <select
           value={selectedYear}
           onChange={(e) => setSelectedYear(e.target.value)}
           aria-label="Filter projects by year"
         >
-          <option value="all">All Years</option>
+          <option value="all">{t("filterAllYear")}</option>
 
           {years.map((year) => (
             <option key={year} value={String(year)}>

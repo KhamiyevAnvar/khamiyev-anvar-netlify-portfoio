@@ -6,6 +6,7 @@ import { ArrowUpRight, FolderOpen } from "lucide-react";
 import projects from "@/data/projects";
 import ProjectCard from "@/components/portfolio/ProjectCard";
 import PortfolioFilters from "@/components/portfolio/PortfolioFilters";
+import { useTranslations } from "next-intl";
 
 import "./portfolio.css";
 
@@ -13,6 +14,8 @@ const INITIAL_PROJECTS = 6;
 const LOAD_MORE_COUNT = 6;
 
 export default function PortfolioPage() {
+  const t = useTranslations("PortfolioPage");
+
   const [selectedTechnology, setSelectedTechnology] = useState("All");
 
   const [selectedYear, setSelectedYear] = useState("all");
@@ -71,23 +74,20 @@ export default function PortfolioPage() {
         <section className="portfolio-intro">
           <div className="portfolio-intro-label">
             <span />
-            MY PORTFOLIO
+            {t("introLabel")}
           </div>
 
           <h1>
-            My Selected
-            <span> Projects.</span>
+            {t("title")}
+            <span>{t("titleHighlight")}</span>
           </h1>
 
-          <p>
-            A collection of projects, ideas and experiences built with modern
-            web technologies.
-          </p>
+          <p>{t("description")}</p>
 
           <div className="portfolio-total">
             <FolderOpen size={19} />
             <strong>{projects.length}</strong>
-            <span>Projects</span>
+            <span>{t("projects")}</span>
           </div>
         </section>
 
@@ -95,12 +95,12 @@ export default function PortfolioPage() {
         <section className="portfolio-controls">
           <div className="portfolio-controls-heading">
             <div>
-              <h2>Explore My Work</h2>
-              <p>Find projects by technology or development year.</p>
+              <h2>{t("exploreTitle")}</h2>
+              <p>{t("exploreDescription")}</p>
             </div>
 
             <span className="portfolio-results-count">
-              {filteredProjects.length} Projects Found
+              {filteredProjects.length} {t("projectsFound")}
             </span>
           </div>
 
@@ -124,11 +124,11 @@ export default function PortfolioPage() {
           ) : (
             <div className="portfolio-empty">
               <FolderOpen size={42} />
-              <h3>No Projects Found</h3>
-              <p>There are no projects matching your selected filters.</p>
+              <h3> {t("noProjects")}</h3>
+              <p>{t("noProjectsDescription")}</p>
 
               <button type="button" onClick={resetFilters}>
-                Clear Filters
+                {t("clearFilters")}
               </button>
             </div>
           )}
@@ -137,8 +137,9 @@ export default function PortfolioPage() {
           {visibleCount < filteredProjects.length && (
             <div className="portfolio-load-more">
               <p>
-                Showing {visibleProjects.length} of {filteredProjects.length}{" "}
-                projects
+                {t("showing")}
+                {visibleProjects.length} {t("of")} {filteredProjects.length}{" "}
+                {t("projectsLoad")}{" "}
               </p>
 
               <button
@@ -147,7 +148,7 @@ export default function PortfolioPage() {
                   setVisibleCount((prev) => prev + LOAD_MORE_COUNT)
                 }
               >
-                Load More Projects
+                {t("loadMore")}
                 <ArrowUpRight size={18} />
               </button>
             </div>

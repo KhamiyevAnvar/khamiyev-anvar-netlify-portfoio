@@ -144,5 +144,26 @@
     "description": "Bunlar veb proqramlaşdırma sahəsində bacarıq və təcrübəmi nümayiş etdirən, üzərində işlədiyim layihələrdən bəziləridir.",
     "loadDescription": "Daha çox işimi görmək istəyirsiniz? Əlavə layihələrimi, ideyalarımı və yaradıcı həllərimi kəşf etmək üçün tam portfolio səhifəmə keçid edin.",
     "loadButton": "Daha Çox Layihə"
+  },
+  "PortfolioPage": {
+    "introLabel": "PORTFELİM",
+    "title": "Seçilmiş",
+    "titleHighlight": " Layihələrim.",
+    "description": "Müasir veb texnologiyaları ilə hazırladığım layihələr, ideyalar və təcrübələr toplusu.",
+    "projects": "Layihə",
+    "exploreTitle": "İşlərimə nəzər sal",
+    "exploreDescription": "Layihələri istifadə olunan texnologiyaya və ya hazırlanma ilinə görə axtar.",
+    "projectsFound": "Layihə tapıldı",
+    "noProjects": "Layihə tapılmadı",
+    "noProjectsDescription": "Seçdiyiniz filtrlərə uyğun heç bir layihə yoxdur.",
+    "clearFilters": "Filtrləri sıfırla",
+    "showing": "Göstərilir",
+    "of": "/",
+    "projectsLoad": "layihələr",
+    "loadMore": "Daha çox layihə göstər",
+
+    "filterTitle": "Texnologiyalar",
+    "filterYear": "Layihə ili",
+    "filterAllYear": "Bütün illər"
   }
 }
